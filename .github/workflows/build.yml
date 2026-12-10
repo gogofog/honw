@@ -19,10 +19,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: pip
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install customtkinter pyinstaller
 
       - name: Generate icon (W.ico)
         run: python HonestiTweaks.py --make-icon
